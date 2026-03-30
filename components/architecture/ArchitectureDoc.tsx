@@ -607,7 +607,7 @@ export function ArchitectureDoc() {
             <SectionMotion>
               <SectionLabel>{"// 05  TEAM"}</SectionLabel>
               <h2 className="mt-4 text-3xl font-bold tracking-tight text-foreground">
-                Built by
+                Team Bug Swatters
               </h2>
             </SectionMotion>
 
@@ -657,7 +657,7 @@ export function ArchitectureDoc() {
               RouteIQ
             </p>
             <p className="font-mono text-[11px] text-muted-foreground">
-              AWS Bedrock · Hackathon 2025
+              HACK'A'WAR 2026
             </p>
           </div>
         </footer>

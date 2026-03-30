@@ -38,7 +38,7 @@ export function Hero() {
             variant="outline"
             className="rounded-full border border-border px-3 py-1 font-mono text-[11px] text-muted-foreground"
           >
-            AWS BEDROCK · HACKATHON 2025
+            HACK'A'WAR 2026
           </Badge>
         </motion.div>
 

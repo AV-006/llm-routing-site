@@ -23,7 +23,7 @@ export default function Home() {
       </main>
       <footer className="border-t border-border/60 px-6 py-6">
         <div className="mx-auto flex max-w-screen-xl flex-col gap-2 font-mono text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
-          <p>RouteIQ · Hackathon 2025 · Team RouteIQ</p>
+          <p>RouteIQ · HACK'A'WAR 2026 · Team Bug Swatters</p>
           <p>Built on Amazon Bedrock</p>
         </div>
       </footer>
